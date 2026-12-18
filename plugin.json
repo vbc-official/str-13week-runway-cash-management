@@ -1,0 +1,17 @@
+{
+  "name": "str-13week-runway-cash-management",
+  "displayName": "Building a Rolling 13-Week Cash Flow and Runway Forecast (Lập dự báo dòng tiền 13 tuần cuốn chiếu và theo dõi đường băng tiền mặt)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-13week-runway-cash-management",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Building a Rolling 13-Week Cash Flow and Runway Forecast | Lập dự báo dòng tiền 13 tuần cuốn chiếu và theo dõi đường băng tiền mặt - Xây dựng bảng dự báo dòng tiền trực tiếp hàng tuần",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-13week-runway-cash-management (Lập dự báo dòng tiền 13 tuần cuốn chiếu và theo dõi đường băng tiền mặt) to my current task",
+    "Validate inputs and checklist for str-13week-runway-cash-management"
+  ]
+}
